@@ -1,0 +1,84 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #fffafc;
+  color: #4b5563;
+}
+
+.page {
+  max-width: 760px;
+  margin: 40px auto;
+  padding: 24px;
+}
+
+.card {
+  background: white;
+  border: 2px solid #fce7f3;
+  border-radius: 22px;
+  padding: 24px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.06);
+  margin-bottom: 20px;
+}
+
+h1, h2 {
+  color: #bd27db75;
+  margin-top: 0;
+}
+
+.tags {
+  margin-top: 12px;
+}
+
+.tag {
+  display: inline-block;
+  background: #fdf2f8;
+  color: #af406e54;
+  padding: 6px 10px;
+  border-radius: 999px;
+  margin: 4px;
+  font-size: 0.9rem;
+}
+
+.graph {
+  display: flex;
+  align-items: flex-end;
+  gap: 16px;
+  height: 180px;
+  margin-top: 20px;
+  padding: 16px;
+  background: #fdf2f8;
+  border-radius: 18px;
+}
+
+.bar-wrap {
+  flex: 1;
+  text-align: center;
+}
+
+.bar {
+  width: 100%;
+  max-width: 70px;
+  margin: 0 auto;
+  background: linear-gradient(to top, #e396be, #f9bcdd);
+  border-radius: 12px 12px 0 0;
+  color: white;
+  font-weight: bold;
+  padding-top: 6px;
+}
+
+.label {
+  margin-top: 6px;
+  font-size: 0.9rem;
+}
+.btn {
+  background: #f472b6;
+  color: white;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background: #db2777;
+}
